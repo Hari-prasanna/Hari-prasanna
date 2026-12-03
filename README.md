@@ -6,11 +6,11 @@
 
 ### About Me
 
-I work in logistics operations and have transitioned into data automation, reporting, and pipeline development through self-teaching. 
+I work in logistics operations and have developed an interest in data, automation, and technology through self-learning and hands-on projects.
 
-As these tools evolve, I prefer to focus on fundamentals, engineering best practices, and learning from past failures, while always exploring the 99 ways a process might go wrong. 
+I'm currently exploring networking, operating systems, and cloud infrastructure to better understand how systems work and communicate with each other. I prefer to focus on fundamentals, good engineering practices, and learning from failures, while exploring the 99 ways a process might go wrong.
 
-Outside the terminal, I'm usually mapping out solution architectures, cooking, reading, or exploring my newfound interest in coffee.
+Outside the terminal, I'm usually sketching solution architectures, cooking, reading, or exploring my newfound interest in coffee.
 
 ---
 
